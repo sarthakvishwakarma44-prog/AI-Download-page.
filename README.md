@@ -26,9 +26,3 @@
 <ul>
     <li>A web browser such as Chrome, Firefox, or Edge.</li>
 </ul>
-
-Created by Sarthak Vishwakarma.
-
-## License
-
-This project is open source. You may use and modify the code for learning and personal projects.
